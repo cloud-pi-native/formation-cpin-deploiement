@@ -236,8 +236,7 @@ construite l'image. Pour le tutoriel, mettez : ***main*** puisque notre image a 
 depuis la branche main.
 
 Enfin, sur l'environnement d'accélération, la génération des DNS et des certificats est automatiquement gérée en
-respectant les sous-domaines liés aux clusters. Pour plus d'informations, consultez la documentation
-[DNS et certificat](https://github.com/cloud-pi-native/documentation-pax/blob/main/specificite-public-cloud.md).
+respectant les sous-domaines liés aux clusters.
 
 ▶️ Définissez l'**ingress.host** en utilisant le nom de votre projet et en respectant le format proposé dans le
 fichier.
